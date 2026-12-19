@@ -156,15 +156,3 @@ cluster commands and draft outputs. The provisional
 names and unresolved entries. Deposit preparation preserves the mapping
 catalogs; catalog read mapping is not repeated. Submission and publication of
 the sequence archive remain pending.
-
-## Citation and development
-
-The versioned code releases are archived under the
-[Zenodo concept DOI](https://doi.org/10.5281/zenodo.23441460). The v0.6.0
-release accompanies preprint v1 and includes the current 213-library reporting.
-The earlier [v0.5.0 archive](https://doi.org/10.5281/zenodo.23441461)
-precedes that reporting. The archives do not contain the reconstructed sequence
-deposit; use the files linked above for the current paper. The public
-supplementary-material link will be added when available.
-[Workflow documentation checks](dev_docs/workflow-documentation.md)
-and [execution records](RUNLOG.md) are maintained separately from the methods guides.
