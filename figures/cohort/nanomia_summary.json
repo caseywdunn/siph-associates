@@ -1,0 +1,38 @@
+{
+  "Pseudoalteromonas": {
+    "validated_specimens": 3,
+    "hosts": [
+      "Nanomia bijuga",
+      "Nanomia septata"
+    ],
+    "samples": [
+      "Ahuja2026__NA35",
+      "Ahuja2026__NA37",
+      "Ahuja2026__NA38"
+    ],
+    "recovered_MAG": false
+  },
+  "Alteromonas": {
+    "validated_specimens": 3,
+    "hosts": [
+      "Nanomia bijuga"
+    ],
+    "samples": [
+      "Ahuja2026__NA33",
+      "Ahuja2026__NA37",
+      "Ahuja2026__NA38"
+    ],
+    "recovered_MAG": false
+  },
+  "Vibrio": {
+    "validated_specimens": 2,
+    "hosts": [
+      "Nanomia bijuga"
+    ],
+    "samples": [
+      "Ahuja2026__NA33",
+      "Ahuja2026__NA37"
+    ],
+    "recovered_MAG": false
+  }
+}

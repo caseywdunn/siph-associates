@@ -62,6 +62,50 @@ additional marker evidence.
 The [supporting-data export](../tables/README.md) includes the complete selected
 genome-quality, phylogenetic, statistical and trematode-comparison files.
 
+### Bacterial detections at three breadth thresholds
+
+The [threshold table](cohort/bacterial_thresholds.tsv) contains one row per
+library and genome detected at any of the three breadth thresholds in
+Table A. It excludes decoy genomes and retains flags for contaminants and
+excluded libraries. Select `biological_include=true` for the biological
+comparisons, then count rows graded `validated` or `high_confidence` in
+the relevant column.
+
+| Genome breadth | Grade column | Detections |
+| --- | --- | ---: |
+| 5% | `grade_at_5pct` | 750 |
+| 10% (primary) | `grade` | 507 |
+| 20% | `grade_at_20pct` | 342 |
+
+The [primary detection table](cohort/bacterial_detections.tsv) covers
+only pairs passing the 10% rule. The [export script](../scripts/export_bacterial_thresholds.py)
+uses the original grades in the [reporting directory](../config/reporting_sources.json)
+and verifies their [checksum](cohort/source_checksums.tsv). Run
+`python3 scripts/export_bacterial_thresholds.py` from the repository root
+if the original `grades/bacterial_grades.tsv` is available under that
+directory. A public clone already contains the exported table.
+
+### Detritus-associated bacteria in *Nanomia*
+
+The [genome matches](cohort/nanomia_detritus.tsv) and
+[specimen summary](cohort/nanomia_summary.json) cover the same three
+groups examined in *Physalia*. The [summary script](../scripts/summarize_nanomia.py)
+uses the primary detections, [host metadata](cohort/sample_metadata.tsv)
+and [list of genera](../config/physalia_detritus.json). Each specimen counts
+once per group even when reads match several reference genomes.
+The specimens were flash-frozen while alive. These detections alone cannot
+distinguish associations during life from bacteria on particles collected
+with the specimens.
+
+To regenerate the *Nanomia* files and check both exports against the
+reported results, run the following from the root of a public clone with
+Python 3.10 or later. Only the standard library is needed.
+
+```bash
+python3 scripts/summarize_nanomia.py
+python3 tests/test_bacterial_exports.py
+```
+
 ### Detritus-associated bacteria in *Physalia*
 
 The [specimen profiles](physalia_detritus/specimen_profiles.tsv) give the
