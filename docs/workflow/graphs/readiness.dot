@@ -4,7 +4,7 @@ digraph snakemake_dag {
     edge[penwidth=2, color=grey];
 	0[label = "all", color = "0.17 0.6 0.85", style="rounded"];
 	1[label = "phase1_ready", color = "0.22 0.6 0.85", style="rounded"];
-	2[label = "snapshot_run_configuration", color = "0.03 0.6 0.85", style="rounded"];
+	2[label = "snapshot_run_configuration", color = "0.04 0.6 0.85", style="rounded"];
 	1 -> 0
 	2 -> 1
 }            

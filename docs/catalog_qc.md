@@ -114,6 +114,14 @@ Their freshness is checked by the existing rule-graph CI job. Regenerate with
 
 ![New nominated reference evidence](workflow/graphs/expanded_references.svg)
 
+The October 2026 analysis also used GTDB-Tk to classify the 12 new OceanDNA
+references. The [reference workflow](../workflow/expanded_references.smk)
+records this step in `classify_new_oceandna_gtdbtk`. When we regenerated
+the graph for v1.0.0, the completed classification was available but the
+temporary reference database and index were no longer staged. Snakemake
+therefore omitted this branch from the graph. The classification results
+are unchanged.
+
 ![Viral gene and boundary evidence](workflow/graphs/viral_catalog_qc.svg)
 
 ## Curated mapping targets

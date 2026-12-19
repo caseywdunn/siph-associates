@@ -10,8 +10,6 @@ digraph snakemake_dag {
 	5[label = "extend_screen_nominations", color = "0.37 0.6 0.85", style="rounded"];
 	6[label = "fetch_new_substitutes", color = "0.44 0.6 0.85", style="rounded"];
 	7[label = "check_new_references_ncbi", color = "0.15 0.6 0.85", style="rounded"];
-	8[label = "classify_new_oceandna_gtdbtk", color = "0.00 0.6 0.85", style="rounded"];
-	8 -> 0
 	1 -> 0
 	6 -> 1
 	2 -> 1
@@ -20,5 +18,4 @@ digraph snakemake_dag {
 	5 -> 4
 	7 -> 6
 	2 -> 7
-	2 -> 8
 }            

@@ -2,15 +2,15 @@ digraph snakemake_dag {
     graph[bgcolor=white, margin=0];
     node[shape=box, style=rounded, fontname=sans,                 fontsize=10, penwidth=2];
     edge[penwidth=2, color=grey];
-	0[label = "screen_pilot", color = "0.63 0.6 0.85", style="rounded"];
+	0[label = "screen_pilot", color = "0.62 0.6 0.85", style="rounded"];
 	1[label = "validate_screen_sample", color = "0.00 0.6 0.85", style="rounded"];
-	2[label = "trim_reads", color = "0.43 0.6 0.85", style="rounded"];
-	3[label = "snapshot_run_configuration", color = "0.03 0.6 0.85", style="rounded"];
+	2[label = "trim_reads", color = "0.41 0.6 0.85", style="rounded"];
+	3[label = "snapshot_run_configuration", color = "0.04 0.6 0.85", style="rounded"];
 	4[label = "kraken_bracken", color = "0.59 0.6 0.85", style="rounded"];
-	5[label = "sylph_screen", color = "0.33 0.6 0.85", style="rounded"];
+	5[label = "sylph_screen", color = "0.32 0.6 0.85", style="rounded"];
 	6[label = "phyloflash_screen", color = "0.60 0.6 0.85", style="rounded"];
-	7[label = "aggregate_phase2", color = "0.42 0.6 0.85", style="rounded"];
-	8[label = "screen_cohort", color = "0.10 0.6 0.85", style="rounded"];
+	7[label = "aggregate_phase2", color = "0.41 0.6 0.85", style="rounded"];
+	8[label = "screen_cohort", color = "0.11 0.6 0.85", style="rounded"];
 	1 -> 0
 	7 -> 0
 	6 -> 1
