@@ -4,7 +4,7 @@ These figures and small data tables summarize the organisms detected with
 siphonophores and the relationships and distributions of their bacteria.
 The [paper-to-analysis index](../README.md#finding-analyses-from-the-paper)
 connects them to the Results sections. Figure numbers below refer to the current
-manuscript and S1 Appendix. Supplementary figures use letters A–H; tables use A–B.
+manuscript and S1 Appendix. Supplementary figures use letters A–H; tables use A–C.
 
 The [sample metadata guide](../docs/sample_metadata.md) defines museum, BioSample,
 collecting-event, tissue-sample, and analysis identifiers. It also links the
@@ -53,13 +53,41 @@ recorded versus assigned depths and the overlap of host, tissue and geography.
 
 Table 1 uses the [domain summary](overview/domain_summary.tsv).
 The supplementary tables summarize detection-threshold sensitivity
-(Table A in S1 Appendix) and inventory the accompanying data (Table B);
-their formatting is maintained with the supplement. See the
+(Table A in S1 Appendix), inventory the accompanying data (Table B) and
+report bacterial profiles for individual *Physalia* specimens (Table C).
+See the
 [statistical methods](../docs/workflow/phase6_analysis/README.md) for sensitivity
 outputs and the [trematode comparison](../docs/waki_sequence_comparison.md) for
 additional marker evidence.
 The [supporting-data export](../tables/README.md) includes the complete selected
 genome-quality, phylogenetic, statistical and trematode-comparison files.
+
+### Detritus-associated bacteria in *Physalia*
+
+The [specimen profiles](physalia_detritus/specimen_profiles.tsv) give the
+fractions assigned to *Pseudoalteromonas*, *Alteromonas* and *Vibrio*.
+[Community tests](physalia_detritus/community_tests.tsv) compare host and
+regional differences before and after excluding detections of these groups.
+The [analysis plan](../docs/physalia_detritus_review_plan.md) explains why
+these fractions cannot establish when the bacteria grew.
+
+To regenerate Table C and the manuscript values from the published tables,
+run `python3 scripts/export_physalia_detritus.py` from the repository root.
+The [full analysis](physalia_detritus/README.md) also needs the original
+[classifier reports](../docs/workflow/screens/README.md), their provenance
+and the [bacterial grades](../docs/workflow/phase6_analysis/README.md)
+under `data/results/`. These intermediate files are outside Git.
+Use the [statistics environment](../envs/stats.yaml) and set `rscript`
+in the [configuration](../config/physalia_detritus.json) to the local
+Rscript executable. The workflow invokes the export automatically.
+
+The [run record](physalia_detritus/provenance.json) identifies the base
+revision and the exact scripts by checksum. Before publication we verified
+the input and output checksums, matched both baseline community tests to
+the [original tests](coauthor_metadata/community_tests.tsv) and confirmed
+that the manuscript copies matched the exported files.
+
+### Other specimen comparisons
 
 The [metadata comparison bundle](coauthor_metadata/) also contains tissue
 incidence, current host-depletion summaries and the historical fixed-catalog

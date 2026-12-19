@@ -1,0 +1,72 @@
+{
+  "completed_utc": "2026-12-15T15:01:59.265233+00:00",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "scripts/analyze_physalia_detritus.py"
+    ],
+    [
+      "/gpfs/gibbs/project/dunn/cwd7/conda_envs/stats_env/bin/Rscript",
+      "workflow/scripts/analyze_physalia_detritus_sensitivity.R",
+      "config/physalia_detritus.json"
+    ],
+    [
+      "/usr/bin/python3",
+      "scripts/export_physalia_detritus.py"
+    ]
+  ],
+  "git_revision": "0cb9d83456759b3b9c49b1c85bc8436653dd6312",
+  "input_source_sha256": {
+    "figures/coauthor_metadata/specimen_context.tsv": "156a349c081a2f7f6fd1cf4477d99591fbb9089b3da83640c68f1e1d608989b6",
+    "figures/coauthor_metadata/contrast_membership.tsv": "6cbb4875875eab55154ae9c3d753a810c4d45e87fd8ea927e1cf8761c38bf90b",
+    "figures/coauthor_metadata/community_tests.tsv": "2dcca6a030c62d59522c546ae282731aeff930b59a38638c8ef1579e2ad871a9",
+    "data/results/manuscript_revision/2026-10-24/phase6_analysis/v3/grades/bacterial_grades.tsv": "22fc490ef15ff2fe70ee41e05f4cb8d885a836e3999ceb6a2862ae53f08fd35f",
+    "config/coauthor_metadata_analysis.json": "4fc3962cd9625cb9908113c23f3edfa72376fc2194ff8c33a6d127e866c32a42",
+    "config/physalia_detritus.json": "62e8685d10b730c1985ac3e11ce030fdf11f533b8dfc2b25113afd87a845efe6",
+    "/gpfs/ycga/work/dunn/cwd7/siph_associates/scripts/run_physalia_detritus_review.py": "818a339ff4abd10ed1d65d64366863217776ec6f1d78c01263eaeb1b94a0387e",
+    "scripts/analyze_physalia_detritus.py": "80f31399a46027fa5840cd3db2174edd352936baa9b5f9aad4b972287366aafd",
+    "scripts/export_physalia_detritus.py": "0cdae0dd78fb5e4308bf399feb7fe5fbb7aed82ea58a30fc1fde435d70622bbe",
+    "workflow/scripts/analyze_physalia_detritus_sensitivity.R": "5b8e38bf8631d45fe2dc76230a5c06986a9d0bfca28b6a7f183c070a17675886",
+    "docs/physalia_detritus_review_plan.md": "8e352067b69641ed31fb1022957a48ab1371cbb557481a2143a2369a41fecb9f"
+  },
+  "output_sha256": {
+    "figures/physalia_detritus/session_info.txt": "633d7474d254e31999547fd462df2a00391b4c5431055cc63fb523d15884e3e4",
+    "figures/physalia_detritus/profile_provenance.json": "051ee4bca92ae84512356454098b40befe24a159c53d9da640ccf3a1d2e2a2c5",
+    "figures/physalia_detritus/specimen_profiles.tex": "a0c7923e4f8e70b9d07d131e343ac71461e7bd86c0635a1555cf3752b9d8b119",
+    "figures/physalia_detritus/group_summary.tsv": "9a4ff3e83a3717bd00e199ba47937603a589a4b458eec2062fba46757fe0d86b",
+    "figures/physalia_detritus/profile_values.tex": "f616ad5452322172f891645ce769fa4b8fc19a61f798bbd2d77f14db4e020487",
+    "figures/physalia_detritus/values.tex": "c117f3fca2361448f039f61b8239fdeedbafe06316bcaa90d2da470b57bc1831",
+    "figures/physalia_detritus/community_tests.tsv": "784803245fb12ffbf02cc15d8c72d20ffad3248829f01ecd75cc25447b91960f",
+    "figures/physalia_detritus/sensitivity_summary.json": "fb5f0018db3a47dc9a705b57223c73dda8ae20f3173e82c922bd36bbf12efdf9",
+    "figures/physalia_detritus/specimen_profiles.tsv": "d608448f8ade3021d2547876b98800ff82773700ec60f4de33e4d05fce5d3914",
+    "figures/physalia_detritus/profile_summary.json": "9f31553a5fdc3dd27f413676d3b9def0f2bb1765571aa84f9de887ef2ec694d4",
+    "figures/physalia_detritus/community_membership.tsv": "a3a20338185c7e0e78c6b37dba069c690e8fa4a192b8f3282c36c3216be3e13c",
+    "figures/physalia_detritus/README.md": "6a38f43815f06f6d9b9e5dea25b431abde7fbdc16368405f36122f8ad6869067"
+  },
+  "settings": {
+    "schema_version": 1,
+    "original_config": "config/coauthor_metadata_analysis.json",
+    "metadata": "figures/coauthor_metadata/specimen_context.tsv",
+    "membership": "figures/coauthor_metadata/contrast_membership.tsv",
+    "original_tests": "figures/coauthor_metadata/community_tests.tsv",
+    "bacterial_grades": "data/results/manuscript_revision/2026-10-24/phase6_analysis/v3/grades/bacterial_grades.tsv",
+    "contrasts": [
+      "utriculus_pacific_regions",
+      "sw_pacific_host_species"
+    ],
+    "grade_column": "grade",
+    "output_dir": "figures/physalia_detritus",
+    "rscript": "/gpfs/gibbs/project/dunn/cwd7/conda_envs/stats_env/bin/Rscript",
+    "interpretation": "Reviewer-requested sensitivity excluding three prespecified detritus-associated genera from validated target-presence profiles. Baseline cohort, filtering, adjustment, permutation seed and number retained. Tests dependence on these groups, not preservation condition or timing of bacterial growth.",
+    "omit_genera": [
+      "Pseudoalteromonas",
+      "Alteromonas",
+      "Vibrio"
+    ]
+  },
+  "checks": [
+    "inputs unchanged",
+    "current baseline reproduced before omission"
+  ],
+  "profile_provenance": "profile_provenance.json"
+}

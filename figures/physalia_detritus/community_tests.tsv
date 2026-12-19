@@ -1,0 +1,5 @@
+contrast	grade_column	omit_detritus_genera	eligible_libraries	included_libraries	excluded_empty_profiles	groups	physical_flowcells	distinct_label_allocations	group_df	residual_df	r_squared	pseudo_f	permutations	p_value	status	dispersion_f	dispersion_p	q_value
+utriculus_pacific_regions	grade	FALSE	42	31	11	3	12	1680	2	16	0.0612255843168904	1.07477858278556	9999	0.2916	tested	1.09723818276569	0.0648	0.2916
+sw_pacific_host_species	grade	FALSE	33	30	3	3	8	9408	2	19	0.132558474143973	4.262151472448	9999	1e-04	tested	0.00667471779685088	0.9993	2e-04
+utriculus_pacific_regions	grade	TRUE	42	31	11	3	12	1680	2	16	0.0615873974827326	1.05840470601141	9999	0.3316	tested	0.949988094214848	0.0993	0.3316
+sw_pacific_host_species	grade	TRUE	33	30	3	3	8	9408	2	19	0.130547955784059	4.26015183519988	9999	2e-04	tested	0.0262177447136927	0.9969	4e-04

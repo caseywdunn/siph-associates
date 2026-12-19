@@ -1,0 +1,13 @@
+{
+  "specimens": 151,
+  "genera": [
+    "Pseudoalteromonas",
+    "Alteromonas",
+    "Vibrio"
+  ],
+  "database": "/gpfs/gibbs/data/db/kraken2/k2_standard_20240904/hash.k2d",
+  "majority_bracken": 1,
+  "majority_kraken": 1,
+  "classification_disagreements": 0,
+  "median_bracken_fraction": 0.020552725495957398
+}
